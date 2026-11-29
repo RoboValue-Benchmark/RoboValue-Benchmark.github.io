@@ -160,7 +160,7 @@ function News() {
     { id: 'general-multimodal-results', date: '2026-11', content: <>Add four general-purpose multimodal foundation models—<strong className="rv-news-model">GPT-6.1 Sol</strong>, <strong className="rv-news-model">Gemini 4 Argon</strong>, <strong className="rv-news-model">Claude Opus 5.5</strong>, and <strong className="rv-news-model">DeepSeek-V4.1-Flash</strong>—to the RoboValue leaderboard (Zero-Shot).</> },
     { id: 'flora-results', date: '2026-11', content: <>Add <strong className="rv-news-model">Flora</strong> to the RoboValue leaderboard (Zero-Shot).</> },
     { id: 'embodied-heart-feature', date: '2026-10', content: <>RoboValue was featured by <strong>具身智能之心</strong> — <a href="https://mp.weixin.qq.com/s/mwxJNB9CZdt97M39rcwHkw" target="_blank" rel="noopener noreferrer" lang="zh">具身赛道当下的盲点：哪些经验被保留、哪些行为需要被强化依然无法标准评测</a>.</> },
-    { id: 'arxiv-release', date: '2026-10', content: <>Our paper <a href="https://arxiv.org/pdf/2610.26663" target="_blank" rel="noopener noreferrer">RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models</a> is available on arXiv.</> },
+    { id: 'arxiv-release', date: '2026-10', content: <>Our paper <a href="https://arxiv.org/abs/2610.26663" target="_blank" rel="noopener noreferrer">RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models</a> is available on arXiv.</> },
   ].sort((a, b) => b.date.localeCompare(a.date));
   return <section className="rv-news-section" id="news" aria-labelledby="news-title">
     <div className="rv-container rv-narrow rv-reveal">
