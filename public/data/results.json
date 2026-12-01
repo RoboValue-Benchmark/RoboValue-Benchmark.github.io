@@ -1,6 +1,6 @@
 {
-  "source": "RoboValue manuscript LaTeX tables: RoboValue Leaderboard, Main Results and Generalization Results",
-  "sourceVersion": "2026-11-19",
+  "source": "RoboValue manuscript tables; existing models from LaTeX, Qwen-4-Max from RoboValue__261201.pdf (Tables 2–4)",
+  "sourceVersion": "2026-12-01",
   "sourceFiles": [
     {
       "path": "RoboValue_paper/sec/5_1RoboValueLeaderboard.tex",
@@ -13,11 +13,15 @@
     {
       "path": "RoboValue_paper/iclr2027_supplementary.tex",
       "sha256": "93399729a610850a0bdf6ba0244c572b2f86592d078b74d9c6d9c0a15c849445"
+    },
+    {
+      "path": "RoboValue__261201.pdf",
+      "sha256": "35072f32d8b272965044797d0828ca715561e6c1c5533120d51d9c536e10a200"
     }
   ],
   "scale": 100,
-  "modelFamilies": 14,
-  "modelVariants": 21,
+  "modelFamilies": 15,
+  "modelVariants": 22,
   "rows": [
     {
       "name": "LIV",
@@ -60,7 +64,7 @@
         }
       },
       "aggregate": {
-        "rank": 13,
+        "rank": 14,
         "understanding": -4.5,
         "tracking": 5.73,
         "diagnosis": 4.49,
@@ -110,7 +114,7 @@
         }
       },
       "aggregate": {
-        "rank": 11,
+        "rank": 12,
         "understanding": 6.89,
         "tracking": 29.52,
         "diagnosis": -3.98,
@@ -160,7 +164,7 @@
         }
       },
       "aggregate": {
-        "rank": 12,
+        "rank": 13,
         "understanding": 1.66,
         "tracking": 14.99,
         "diagnosis": 0.72,
@@ -210,7 +214,7 @@
         }
       },
       "aggregate": {
-        "rank": 5,
+        "rank": 6,
         "understanding": 40.39,
         "tracking": 52.9,
         "diagnosis": 5.27,
@@ -260,7 +264,7 @@
         }
       },
       "aggregate": {
-        "rank": 15,
+        "rank": 16,
         "understanding": -11.67,
         "tracking": 42.88,
         "diagnosis": -11.24,
@@ -310,7 +314,7 @@
         }
       },
       "aggregate": {
-        "rank": 14,
+        "rank": 15,
         "understanding": -9.46,
         "tracking": 42.83,
         "diagnosis": -13.2,
@@ -360,7 +364,7 @@
         }
       },
       "aggregate": {
-        "rank": 7,
+        "rank": 8,
         "understanding": 58.37,
         "tracking": 43.36,
         "diagnosis": -13.33,
@@ -410,7 +414,7 @@
         }
       },
       "aggregate": {
-        "rank": 8,
+        "rank": 9,
         "understanding": 51.75,
         "tracking": 42.59,
         "diagnosis": -9.89,
@@ -460,7 +464,7 @@
         }
       },
       "aggregate": {
-        "rank": 10,
+        "rank": 11,
         "understanding": 26.75,
         "tracking": 22.8,
         "diagnosis": -6.45,
@@ -510,7 +514,7 @@
         }
       },
       "aggregate": {
-        "rank": 9,
+        "rank": 10,
         "understanding": 25.32,
         "tracking": 34.46,
         "diagnosis": -10.83,
@@ -560,7 +564,7 @@
         }
       },
       "aggregate": {
-        "rank": 17,
+        "rank": 18,
         "understanding": -9.41,
         "tracking": 8.74,
         "diagnosis": -26.25,
@@ -610,7 +614,7 @@
         }
       },
       "aggregate": {
-        "rank": 16,
+        "rank": 17,
         "understanding": 4.45,
         "tracking": 18.03,
         "diagnosis": -26.99,
@@ -860,7 +864,7 @@
         }
       },
       "aggregate": {
-        "rank": 6,
+        "rank": 7,
         "understanding": 42.92,
         "tracking": 54.28,
         "diagnosis": 0.3,
@@ -1218,6 +1222,56 @@
         "overall": 23.58
       },
       "logo_url": "https://robovalue-benchmark.github.io/assets/model-logos/png/vlac-8b-one.png"
+    },
+    {
+      "name": "Qwen-4-Max",
+      "preview": false,
+      "setting": "zero",
+      "id": "qwen-4-max-zero",
+      "order": 24,
+      "conditions": {
+        "id": {
+          "sa": 87.52,
+          "tga_ct": 70.18,
+          "tga_cf": 35.02,
+          "voc": 89.89,
+          "cycle_voc": 86.36,
+          "memory_voc": 57.48,
+          "fpl": 35.2,
+          "trr": 27.44,
+          "vs": 8.1,
+          "csvc": 41.43
+        },
+        "emb": {
+          "sa": 89.44,
+          "tga_ct": 76.37,
+          "tga_cf": 39.37,
+          "voc": 92.36,
+          "cycle_voc": 88.73,
+          "memory_voc": 42.93,
+          "fpl": 34.99,
+          "vs": 6.99
+        },
+        "env": {
+          "sa": 83.32,
+          "tga_ct": 80.44,
+          "tga_cf": 34.04,
+          "voc": 84.39,
+          "cycle_voc": 79.64,
+          "memory_voc": 54.14,
+          "fpl": 32.54,
+          "vs": 6.59
+        }
+      },
+      "aggregate": {
+        "rank": 5,
+        "understanding": 46.71,
+        "tracking": 69.96,
+        "diagnosis": 2.96,
+        "consistency": 42.22,
+        "overall": 37.34
+      },
+      "logo_url": "https://robovalue-benchmark.github.io/assets/model-logos/png/qwen-4-max-zero.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "source": "RoboValue manuscript LaTeX: Subtask Identification Results",
-  "sourceVersion": "2026-11-19",
+  "source": "RoboValue manuscript Subtask Identification Results; existing models from LaTeX, Qwen-4-Max from RoboValue__261201.pdf (Table 6)",
+  "sourceVersion": "2026-12-01",
   "scale": 100,
   "includedInOverall": false,
   "rows": [
@@ -93,12 +93,26 @@
         "env": 18.05
       },
       "overall": 20.61
+    },
+    {
+      "name": "Qwen-4-Max",
+      "setting": "zero",
+      "conditions": {
+        "id": 36.98,
+        "emb": 39.05,
+        "env": 29.22
+      },
+      "overall": 35.08
     }
   ],
   "sourceFiles": [
     {
       "path": "RoboValue_paper/sec/5_Experiment.tex",
       "sha256": "72c52c99a2d9193cfd54295915713d373fbe3a52400e321b94c12f0b04a2cf89"
+    },
+    {
+      "path": "RoboValue__261201.pdf",
+      "sha256": "35072f32d8b272965044797d0828ca715561e6c1c5533120d51d9c536e10a200"
     }
   ]
 }

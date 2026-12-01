@@ -143,5 +143,15 @@
     "assetSource": "https://media.luminis-sim.com/media/shared/teams/deepseek.webp",
     "reviewed": "2026-11-18",
     "selectionNote": "Exact image used by RoboDojo for the corresponding model family; family/provider mark, not a version-specific logo."
+  },
+  "Qwen": {
+    "src": "/assets/model-logos/qwen.png",
+    "label": "Qwen · official brand icon",
+    "kind": "product",
+    "source": "https://qwen.ai/blog?id=qwen4-max",
+    "assetSource": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+    "projectURL": "https://qwen.ai/blog?id=qwen4-max",
+    "reviewed": "2026-12-01",
+    "selectionNote": "Exact icon referenced by the official Qwen website and Qwen4-Max launch page; copied without modification."
   }
 }
