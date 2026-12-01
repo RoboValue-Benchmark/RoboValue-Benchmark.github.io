@@ -73,7 +73,7 @@ Reference: https://robodojo-benchmark.com/leaderboard#robodojo
 Mark: https://media.luminis-sim.com/media/shared/teams/NV.png
 Project: https://research.nvidia.com/labs/gear/flora/
 
-Qwen-4-Max — Qwen official brand icon
+Qwen4-Max — Qwen official brand icon
 Project: https://qwen.ai/blog?id=qwen4-max
 Mark: https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png
 Exact official website icon, copied without modification.

@@ -1224,7 +1224,7 @@
       "logo_url": "https://robovalue-benchmark.github.io/assets/model-logos/png/vlac-8b-one.png"
     },
     {
-      "name": "Qwen-4-Max",
+      "name": "Qwen4-Max",
       "preview": false,
       "setting": "zero",
       "id": "qwen-4-max-zero",

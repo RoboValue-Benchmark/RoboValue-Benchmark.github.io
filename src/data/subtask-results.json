@@ -95,7 +95,7 @@
       "overall": 20.61
     },
     {
-      "name": "Qwen-4-Max",
+      "name": "Qwen4-Max",
       "setting": "zero",
       "conditions": {
         "id": 36.98,

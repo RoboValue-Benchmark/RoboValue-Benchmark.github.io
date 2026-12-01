@@ -144,7 +144,7 @@
     "reviewed": "2026-11-18",
     "selectionNote": "Exact image used by RoboDojo for the corresponding model family; family/provider mark, not a version-specific logo."
   },
-  "Qwen": {
+  "Qwen4": {
     "src": "/assets/model-logos/qwen.png",
     "label": "Qwen · official brand icon",
     "kind": "product",

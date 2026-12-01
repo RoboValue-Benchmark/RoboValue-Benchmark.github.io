@@ -157,6 +157,7 @@ function Introduction() {
 function News() {
   // Keep each entry as one sentence; newest dates come first.
   const items = [
+    { id: 'qwen4-max-results', date: '2026-12', content: <>Add <strong className="rv-news-model">Qwen4-Max</strong> to the RoboValue leaderboard (Zero-Shot).</> },
     { id: 'general-multimodal-results', date: '2026-11', content: <>Add four general-purpose multimodal foundation models—<strong className="rv-news-model">GPT-6.1 Sol</strong>, <strong className="rv-news-model">Gemini 4 Argon</strong>, <strong className="rv-news-model">Claude Opus 5.5</strong>, and <strong className="rv-news-model">DeepSeek-V4.1-Flash</strong>—to the RoboValue leaderboard (Zero-Shot).</> },
     { id: 'flora-results', date: '2026-11', content: <>Add <strong className="rv-news-model">Flora</strong> to the RoboValue leaderboard (Zero-Shot).</> },
     { id: 'embodied-heart-feature', date: '2026-10', content: <>RoboValue was featured by <strong>具身智能之心</strong> — <a href="https://mp.weixin.qq.com/s/mwxJNB9CZdt97M39rcwHkw" target="_blank" rel="noopener noreferrer" lang="zh">具身赛道当下的盲点：哪些经验被保留、哪些行为需要被强化依然无法标准评测</a>.</> },
